@@ -1,0 +1,23 @@
+
+{
+  "name": "github-api-integration",
+  "version": "1.0.0",
+  "description": "API Integration Internship Assignment - GitHub Repos & Issues",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "github",
+    "api",
+    "assignment",
+    "integration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "fs-extra": "^11.1.1"
+  }
+}
